@@ -1,4 +1,4 @@
-# Keelwire statistics (2026-11-30)
+# Keelwire statistics (2026-12-02)
 
 Total downloads, all releases: **3**
 
